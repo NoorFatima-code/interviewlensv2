@@ -1,0 +1,6 @@
+{
+  "name": "InterviewLens",
+  "description": "An AI-powered mock interview coach that detects bluffing and evaluates answer substance using the STAR method.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
